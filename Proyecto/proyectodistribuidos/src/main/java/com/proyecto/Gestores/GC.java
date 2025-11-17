@@ -94,7 +94,7 @@ public class GC {
         try {
             if (partes.length < 3) {
                 String error = "ERROR: Use formato PRESTAR,ISBN,USUARIO";
-                System.err.println("  [ERROR] " + msgCliente);
+                System.err.println("  [ERROR] " + error);
                 socketPS.send(error.getBytes());
                 return;
             }
@@ -119,9 +119,9 @@ public class GC {
             byte[] respuestaBytes = socketPrestamo.recv();
 
             if (respuestaBytes == null) {
-                 String msgCliente = "ERROR: No fue posible procesar el préstamo en este momento. Intente más tarde.";
-                System.err.println("[ERROR] ActorPrestamo no responde (timeout)");
-                socketPS.send(msgCliente.getBytes(ZMQ.CHARSET));
+                String error = "ERROR: ActorPrestamo no responde (timeout)";
+                System.err.println("  [ERROR] " + error);
+                socketPS.send(error.getBytes());
                 return;
             }
 
@@ -131,14 +131,10 @@ public class GC {
             socketPS.send(respuestaBytes);
 
         } catch (Exception e) {
-        // LOG para ti (aquí sí se ve el Errno)
-        System.err.println("  [ERROR] Excepción al procesar préstamo: " + e.getMessage());
-        e.printStackTrace();
-
-        // Mensaje GENÉRICO para el cliente (sin detalles técnicos)
-        String msgCliente = "ERROR: No fue posible procesar el préstamo en este momento. Intente más tarde.";
-        socketPS.send(msgCliente.getBytes(ZMQ.CHARSET));
-    }
+            String error = "ERROR: Fallo procesando prestamo: " + e.getMessage();
+            System.err.println("  [ERROR] " + error);
+            socketPS.send(error.getBytes());
+        }
     }
 
     private static void manejarDevolucion(Socket socketPS, Socket socketDevolver, String[] partes) {
