@@ -34,7 +34,7 @@ public class GC {
 
             Socket socketPrestamo = context.createSocket(SocketType.REQ);
             socketPrestamo.connect(direccionActorPrestamo);
-            socketPrestamo.setReceiveTimeOut(5000);
+            socketPrestamo.setReceiveTimeOut(7000);
             System.out.println("[OK] Conectado a ActorPrestamo");
 
             Socket socketDevolver = context.createSocket(SocketType.PUB);

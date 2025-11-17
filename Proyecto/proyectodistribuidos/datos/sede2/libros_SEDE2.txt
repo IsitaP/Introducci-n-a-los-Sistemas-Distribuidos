@@ -10,8 +10,8 @@ ISBN0998,Pedro Páramo Vol.9,Isaac Asimov,1,0
 ISBN0515,Lolita Vol.6,Isaac Asimov,1,0
 ISBN0757,Mrs. Dalloway Vol.8,Gabriel García Márquez,2,0
 ISBN0999,La Odisea Vol.10,Juan Rulfo,2,0
-ISBN0992,Orgullo y Prejuicio Vol.3,Juan Rulfo,10,0
 ISBN0750,Ulises Vol.1,Isabel Allende,1,0
+ISBN0992,Orgullo y Prejuicio Vol.3,Juan Rulfo,10,0
 ISBN0751,Ficciones Vol.2,Ernesto Sabato,1,0
 ISBN0993,Ulises Vol.4,León Tolstói,1,0
 ISBN0510,En Busca del Tiempo Perdido Vol.1,Albert Camus,1,0
@@ -23,129 +23,129 @@ ISBN0995,Ulises Vol.6,Gustave Flaubert,2,0
 ISBN0990,Lolita Vol.1,Franz Kafka,7,0
 ISBN0991,Cien Años de Soledad Vol.2,Albert Camus,1,0
 ISBN0509,El Señor de los Anillos Vol.10,Marcel Proust,9,0
-ISBN0989,El Extranjero Vol.10,James Joyce,1,0
-ISBN0747,Cien Años de Soledad Vol.8,Octavio Paz,3,0
 ISBN0505,1984 Vol.6,William Gibson,2,0
-ISBN0748,Don Quijote de la Mancha Vol.9,Frank Herbert,3,0
+ISBN0747,Cien Años de Soledad Vol.8,Octavio Paz,3,0
+ISBN0989,El Extranjero Vol.10,James Joyce,1,0
 ISBN0506,Cien Años de Soledad Vol.7,Virginia Woolf,4,0
-ISBN0749,Don Quijote de la Mancha Vol.10,Frank Herbert,1,0
+ISBN0748,Don Quijote de la Mancha Vol.9,Frank Herbert,3,0
 ISBN0507,Fundación Vol.8,Julio Cortázar,5,0
+ISBN0749,Don Quijote de la Mancha Vol.10,Frank Herbert,1,0
 ISBN0508,Fundación Vol.9,Virginia Woolf,3,0
-ISBN0765,1984 Vol.6,F. Scott Fitzgerald,1,0
 ISBN0523,Guerra y Paz Vol.4,Julio Cortázar,1,0
-ISBN0766,Guerra y Paz Vol.7,Frank Herbert,3,0
+ISBN0765,1984 Vol.6,F. Scott Fitzgerald,1,0
 ISBN0524,Lolita Vol.5,Victor Hugo,1,0
-ISBN0767,Cien Años de Soledad Vol.8,J.K. Rowling,1,1
+ISBN0766,Guerra y Paz Vol.7,Frank Herbert,3,0
 ISBN0525,En Busca del Tiempo Perdido Vol.6,Jorge Luis Borges,3,0
-ISBN0768,El Túnel Vol.9,Vladimir Nabokov,1,0
+ISBN0767,Cien Años de Soledad Vol.8,J.K. Rowling,1,1
 ISBN0526,Ulises Vol.7,Julio Cortázar,1,0
+ISBN0768,El Túnel Vol.9,Vladimir Nabokov,1,0
 ISBN0761,Los Miserables Vol.2,Jane Austen,3,0
-ISBN0762,El Extranjero Vol.3,Isaac Asimov,1,1
 ISBN0520,Crónica de una Muerte Anunciada Vol.1,Victor Hugo,5,1
-ISBN0763,El Hobbit Vol.4,Fiódor Dostoyevski,4,2
+ISBN0762,El Extranjero Vol.3,Isaac Asimov,1,1
 ISBN0521,La Casa de los Espíritus Vol.2,Juan Rulfo,5,0
-ISBN0764,Ficciones Vol.5,J.K. Rowling,7,0
+ISBN0763,El Hobbit Vol.4,Fiódor Dostoyevski,4,2
 ISBN0522,Guerra y Paz Vol.3,Albert Camus,2,0
+ISBN0764,Ficciones Vol.5,J.K. Rowling,7,0
 ISBN0760,El Gran Gatsby Vol.1,Vladimir Nabokov,1,1
-ISBN0758,Crimen y Castigo Vol.9,Julio Cortázar,3,0
 ISBN0516,1984 Vol.7,Fiódor Dostoyevski,1,1
-ISBN0759,Madame Bovary Vol.10,William Shakespeare,5,0
+ISBN0758,Crimen y Castigo Vol.9,Julio Cortázar,3,0
 ISBN0517,Lolita Vol.8,Jorge Luis Borges,4,0
+ISBN0759,Madame Bovary Vol.10,William Shakespeare,5,0
 ISBN0518,Crimen y Castigo Vol.9,Victor Hugo,3,0
 ISBN0519,1984 Vol.10,Jane Austen,5,0
-ISBN0974,Neuromante Vol.5,Franz Kafka,1,0
 ISBN0732,El Extranjero Vol.3,Fiódor Dostoyevski,2,0
-ISBN0975,El Aleph Vol.6,León Tolstói,1,0
+ISBN0974,Neuromante Vol.5,Franz Kafka,1,0
 ISBN0733,Crimen y Castigo Vol.4,Jane Austen,1,1
-ISBN0976,La Metamorfosis Vol.7,Ernesto Sabato,3,1
+ISBN0975,El Aleph Vol.6,León Tolstói,1,0
 ISBN0734,Fundación Vol.5,Jane Austen,2,0
-ISBN0977,Ficciones Vol.8,Julio Cortázar,3,0
+ISBN0976,La Metamorfosis Vol.7,Ernesto Sabato,3,1
 ISBN0735,La Odisea Vol.6,William Gibson,2,0
+ISBN0977,Ficciones Vol.8,Julio Cortázar,3,0
 ISBN0970,El Túnel Vol.1,William Shakespeare,5,1
 ISBN0971,Rayuela Vol.2,Gustave Flaubert,2,0
-ISBN0972,El Gran Gatsby Vol.3,Julio Cortázar,2,1
 ISBN0730,Pedro Páramo Vol.1,Jorge Luis Borges,1,1
-ISBN0973,Crónica de una Muerte Anunciada Vol.4,James Joyce,4,0
+ISBN0972,El Gran Gatsby Vol.3,Julio Cortázar,2,1
 ISBN0731,El Gran Gatsby Vol.2,James Joyce,3,0
+ISBN0973,Crónica de una Muerte Anunciada Vol.4,James Joyce,4,0
 ISBN0729,El Extranjero Vol.10,Virginia Woolf,5,1
-ISBN0967,Mrs. Dalloway Vol.8,Octavio Paz,2,1
 ISBN0725,Neuromante Vol.6,William Shakespeare,3,0
-ISBN0968,1984 Vol.9,Virginia Woolf,4,0
+ISBN0967,Mrs. Dalloway Vol.8,Octavio Paz,2,1
 ISBN0726,El Señor de los Anillos Vol.7,Jane Austen,2,0
-ISBN0969,El Hobbit Vol.10,Octavio Paz,2,0
+ISBN0968,1984 Vol.9,Virginia Woolf,4,0
 ISBN0727,En Busca del Tiempo Perdido Vol.8,León Tolstói,5,0
+ISBN0969,El Hobbit Vol.10,Octavio Paz,2,0
 ISBN0728,1984 Vol.9,Miguel de Cervantes,5,0
-ISBN0985,Crimen y Castigo Vol.6,Gustave Flaubert,4,0
-ISBN0743,Harry Potter Vol.4,Isabel Allende,4,0
 ISBN0501,La Metamorfosis Vol.2,Franz Kafka,5,0
-ISBN0986,Harry Potter Vol.7,Isaac Asimov,1,0
-ISBN0744,La Metamorfosis Vol.5,León Tolstói,1,0
+ISBN0743,Harry Potter Vol.4,Isabel Allende,4,0
+ISBN0985,Crimen y Castigo Vol.6,Gustave Flaubert,4,0
 ISBN0502,1984 Vol.3,Homero,5,0
-ISBN0987,La Casa de los Espíritus Vol.8,F. Scott Fitzgerald,1,0
-ISBN0745,Hamlet Vol.6,Gustave Flaubert,1,1
+ISBN0744,La Metamorfosis Vol.5,León Tolstói,1,0
+ISBN0986,Harry Potter Vol.7,Isaac Asimov,1,0
 ISBN0503,La Odisea Vol.4,J.R.R. Tolkien,4,0
-ISBN0988,Crimen y Castigo Vol.9,Juan Rulfo,7,0
-ISBN0746,Fundación Vol.7,Isaac Asimov,1,0
+ISBN0745,Hamlet Vol.6,Gustave Flaubert,1,1
+ISBN0987,La Casa de los Espíritus Vol.8,F. Scott Fitzgerald,1,0
 ISBN0504,La Casa de los Espíritus Vol.5,Frank Herbert,3,0
+ISBN0746,Fundación Vol.7,Isaac Asimov,1,0
+ISBN0988,Crimen y Castigo Vol.9,Juan Rulfo,7,0
 ISBN0981,Don Quijote de la Mancha Vol.2,Gustave Flaubert,2,0
-ISBN0982,Mrs. Dalloway Vol.3,Juan Rulfo,2,0
 ISBN0740,Don Quijote de la Mancha Vol.1,Fiódor Dostoyevski,9,0
-ISBN0983,La Metamorfosis Vol.4,George Orwell,2,0
+ISBN0982,Mrs. Dalloway Vol.3,Juan Rulfo,2,0
 ISBN0741,Pedro Páramo Vol.2,William Gibson,4,0
-ISBN0984,Fundación Vol.5,James Joyce,5,0
-ISBN0742,El Aleph Vol.3,Isabel Allende,4,0
+ISBN0983,La Metamorfosis Vol.4,George Orwell,2,0
 ISBN0500,Crimen y Castigo Vol.1,James Joyce,1,1
+ISBN0742,El Aleph Vol.3,Isabel Allende,4,0
+ISBN0984,Fundación Vol.5,James Joyce,5,0
 ISBN0980,El Extranjero Vol.1,Isaac Asimov,2,0
-ISBN0978,Fundación Vol.9,León Tolstói,4,0
 ISBN0736,Don Quijote de la Mancha Vol.7,Albert Camus,2,0
-ISBN0979,En Busca del Tiempo Perdido Vol.10,Ernesto Sabato,4,0
+ISBN0978,Fundación Vol.9,León Tolstói,4,0
 ISBN0737,El Aleph Vol.8,Frank Herbert,5,0
+ISBN0979,En Busca del Tiempo Perdido Vol.10,Ernesto Sabato,4,0
 ISBN0738,Neuromante Vol.9,Virginia Woolf,1,0
 ISBN0739,Dune Vol.10,George Orwell,2,0
-ISBN0952,Crónica de una Muerte Anunciada Vol.3,J.R.R. Tolkien,5,0
 ISBN0710,La Metamorfosis Vol.1,Ernesto Sabato,2,0
-ISBN0953,Rayuela Vol.4,Albert Camus,8,0
+ISBN0952,Crónica de una Muerte Anunciada Vol.3,J.R.R. Tolkien,5,0
 ISBN0711,La Casa de los Espíritus Vol.2,Marcel Proust,1,0
-ISBN0954,Don Quijote de la Mancha Vol.5,Isaac Asimov,2,0
+ISBN0953,Rayuela Vol.4,Albert Camus,8,0
 ISBN0712,El Extranjero Vol.3,Fiódor Dostoyevski,4,0
-ISBN0955,Ficciones Vol.6,William Shakespeare,1,0
+ISBN0954,Don Quijote de la Mancha Vol.5,Isaac Asimov,2,0
 ISBN0713,El Gran Gatsby Vol.4,Albert Camus,9,0
+ISBN0955,Ficciones Vol.6,William Shakespeare,1,0
 ISBN0950,Don Quijote de la Mancha Vol.1,Juan Rulfo,1,0
 ISBN0951,Cien Años de Soledad Vol.2,Isabel Allende,1,0
-ISBN0949,Crónica de una Muerte Anunciada Vol.10,F. Scott Fitzgerald,1,1
 ISBN0707,Don Quijote de la Mancha Vol.8,Jane Austen,1,0
+ISBN0949,Crónica de una Muerte Anunciada Vol.10,F. Scott Fitzgerald,1,1
 ISBN0708,1984 Vol.9,Jane Austen,5,0
 ISBN0709,1984 Vol.10,Jorge Luis Borges,2,1
-ISBN0945,Cien Años de Soledad Vol.6,León Tolstói,1,0
 ISBN0703,Crimen y Castigo Vol.4,Isaac Asimov,1,0
-ISBN0946,El Gran Gatsby Vol.7,Gabriel García Márquez,1,0
+ISBN0945,Cien Años de Soledad Vol.6,León Tolstói,1,0
 ISBN0704,Fundación Vol.5,Virginia Woolf,1,0
-ISBN0947,Guerra y Paz Vol.8,Gustave Flaubert,2,0
+ISBN0946,El Gran Gatsby Vol.7,Gabriel García Márquez,1,0
 ISBN0705,El Hobbit Vol.6,Marcel Proust,4,0
-ISBN0948,Cien Años de Soledad Vol.9,Marcel Proust,4,0
+ISBN0947,Guerra y Paz Vol.8,Gustave Flaubert,2,0
 ISBN0706,El Hobbit Vol.7,Virginia Woolf,7,0
-ISBN0963,La Metamorfosis Vol.4,Jorge Luis Borges,2,0
+ISBN0948,Cien Años de Soledad Vol.9,Marcel Proust,4,0
 ISBN0721,El Extranjero Vol.2,Franz Kafka,1,0
-ISBN0964,El Aleph Vol.5,Isabel Allende,3,0
+ISBN0963,La Metamorfosis Vol.4,Jorge Luis Borges,2,0
 ISBN0722,El Hobbit Vol.3,Marcel Proust,1,1
-ISBN0965,Don Quijote de la Mancha Vol.6,Gabriel García Márquez,4,1
+ISBN0964,El Aleph Vol.5,Isabel Allende,3,0
 ISBN0723,Ulises Vol.4,Julio Cortázar,3,0
-ISBN0966,Orgullo y Prejuicio Vol.7,Miguel de Cervantes,2,0
+ISBN0965,Don Quijote de la Mancha Vol.6,Gabriel García Márquez,4,1
 ISBN0724,El Gran Gatsby Vol.5,Gabriel García Márquez,1,0
+ISBN0966,Orgullo y Prejuicio Vol.7,Miguel de Cervantes,2,0
 ISBN0960,El Gran Gatsby Vol.1,Miguel de Cervantes,5,0
 ISBN0961,Orgullo y Prejuicio Vol.2,William Shakespeare,5,0
-ISBN0962,Pedro Páramo Vol.3,Isabel Allende,5,0
 ISBN0720,Harry Potter Vol.1,Ernesto Sabato,3,0
+ISBN0962,Pedro Páramo Vol.3,Isabel Allende,5,0
 ISBN0718,El Hobbit Vol.9,J.K. Rowling,1,0
 ISBN0719,Madame Bovary Vol.10,Vladimir Nabokov,2,1
-ISBN0956,La Casa de los Espíritus Vol.7,Ernesto Sabato,2,0
 ISBN0714,Ulises Vol.5,Frank Herbert,3,0
-ISBN0957,Los Miserables Vol.8,Jorge Luis Borges,2,0
+ISBN0956,La Casa de los Espíritus Vol.7,Ernesto Sabato,2,0
 ISBN0715,Fundación Vol.6,Miguel de Cervantes,1,0
-ISBN0958,Lolita Vol.9,William Gibson,1,0
+ISBN0957,Los Miserables Vol.8,Jorge Luis Borges,2,0
 ISBN0716,El Aleph Vol.7,F. Scott Fitzgerald,1,0
-ISBN0959,Pedro Páramo Vol.10,Miguel de Cervantes,1,0
+ISBN0958,Lolita Vol.9,William Gibson,1,0
 ISBN0717,La Metamorfosis Vol.8,Miguel de Cervantes,1,0
+ISBN0959,Pedro Páramo Vol.10,Miguel de Cervantes,1,0
 ISBN0930,Lolita Vol.1,Julio Cortázar,5,1
 ISBN0931,1984 Vol.2,Marcel Proust,7,0
 ISBN0932,Ulises Vol.3,Gabriel García Márquez,8,1
@@ -158,12 +158,12 @@ ISBN0924,El Túnel Vol.5,James Joyce,2,0
 ISBN0925,Guerra y Paz Vol.6,William Shakespeare,1,0
 ISBN0926,Crónica de una Muerte Anunciada Vol.7,Vladimir Nabokov,1,0
 ISBN0941,La Metamorfosis Vol.2,George Orwell,6,0
-ISBN0942,Ficciones Vol.3,Frank Herbert,1,0
 ISBN0700,El Extranjero Vol.1,Franz Kafka,1,0
-ISBN0943,Lolita Vol.4,León Tolstói,1,0
+ISBN0942,Ficciones Vol.3,Frank Herbert,1,0
 ISBN0701,Crónica de una Muerte Anunciada Vol.2,Homero,1,1
-ISBN0944,Mrs. Dalloway Vol.5,James Joyce,5,0
+ISBN0943,Lolita Vol.4,León Tolstói,1,0
 ISBN0702,La Odisea Vol.3,Homero,3,0
+ISBN0944,Mrs. Dalloway Vol.5,James Joyce,5,0
 ISBN0940,Guerra y Paz Vol.1,Miguel de Cervantes,9,0
 ISBN0938,Guerra y Paz Vol.9,Jorge Luis Borges,2,0
 ISBN0939,Ficciones Vol.10,Isaac Asimov,1,0
@@ -171,77 +171,77 @@ ISBN0934,El Túnel Vol.5,Vladimir Nabokov,5,0
 ISBN0935,En Busca del Tiempo Perdido Vol.6,Fiódor Dostoyevski,5,0
 ISBN0936,Don Quijote de la Mancha Vol.7,Victor Hugo,1,0
 ISBN0937,El Señor de los Anillos Vol.8,Franz Kafka,8,0
-ISBN0116,1984 Vol.7,Gustave Flaubert,3,1
 ISBN0358,Ficciones Vol.9,Victor Hugo,5,0
-ISBN0359,Orgullo y Prejuicio Vol.10,Vladimir Nabokov,2,0
+ISBN0116,1984 Vol.7,Gustave Flaubert,3,1
 ISBN0117,La Odisea Vol.8,Gustave Flaubert,5,0
+ISBN0359,Orgullo y Prejuicio Vol.10,Vladimir Nabokov,2,0
 ISBN0118,Don Quijote de la Mancha Vol.9,Octavio Paz,1,1
 ISBN0119,La Metamorfosis Vol.10,Isaac Asimov,3,0
-ISBN0596,La Odisea Vol.7,León Tolstói,3,0
-ISBN0112,El Extranjero Vol.3,Frank Herbert,10,1
 ISBN0354,En Busca del Tiempo Perdido Vol.5,Albert Camus,3,0
-ISBN0597,El Túnel Vol.8,Gabriel García Márquez,1,0
-ISBN0113,Crimen y Castigo Vol.4,Julio Cortázar,7,0
+ISBN0112,El Extranjero Vol.3,Frank Herbert,10,1
+ISBN0596,La Odisea Vol.7,León Tolstói,3,0
 ISBN0355,Orgullo y Prejuicio Vol.6,Homero,1,0
-ISBN0598,La Odisea Vol.9,Virginia Woolf,3,0
-ISBN0114,Lolita Vol.5,Albert Camus,2,1
+ISBN0113,Crimen y Castigo Vol.4,Julio Cortázar,7,0
+ISBN0597,El Túnel Vol.8,Gabriel García Márquez,1,0
 ISBN0356,Lolita Vol.7,Ernesto Sabato,4,0
-ISBN0599,En Busca del Tiempo Perdido Vol.10,William Gibson,4,0
-ISBN0115,Harry Potter Vol.6,J.K. Rowling,3,0
+ISBN0114,Lolita Vol.5,Albert Camus,2,1
+ISBN0598,La Odisea Vol.9,Virginia Woolf,3,0
 ISBN0357,Orgullo y Prejuicio Vol.8,Gabriel García Márquez,3,0
-ISBN0592,El Señor de los Anillos Vol.3,Marcel Proust,4,1
+ISBN0115,Harry Potter Vol.6,J.K. Rowling,3,0
+ISBN0599,En Busca del Tiempo Perdido Vol.10,William Gibson,4,0
 ISBN0350,Don Quijote de la Mancha Vol.1,George Orwell,1,0
-ISBN0593,La Odisea Vol.4,Miguel de Cervantes,3,0
+ISBN0592,El Señor de los Anillos Vol.3,Marcel Proust,4,1
 ISBN0351,Fundación Vol.2,León Tolstói,6,0
-ISBN0594,Harry Potter Vol.5,Gabriel García Márquez,3,0
-ISBN0110,Harry Potter Vol.1,Jane Austen,5,0
+ISBN0593,La Odisea Vol.4,Miguel de Cervantes,3,0
 ISBN0352,En Busca del Tiempo Perdido Vol.3,J.K. Rowling,8,0
-ISBN0595,Dune Vol.6,Homero,1,0
-ISBN0111,Guerra y Paz Vol.2,William Shakespeare,1,0
+ISBN0110,Harry Potter Vol.1,Jane Austen,5,0
+ISBN0594,Harry Potter Vol.5,Gabriel García Márquez,3,0
 ISBN0353,1984 Vol.4,J.R.R. Tolkien,3,0
+ISBN0111,Guerra y Paz Vol.2,William Shakespeare,1,0
+ISBN0595,Dune Vol.6,Homero,1,0
 ISBN0590,Crónica de una Muerte Anunciada Vol.1,Ernesto Sabato,1,1
 ISBN0591,Neuromante Vol.2,Gustave Flaubert,2,0
 ISBN0109,Hamlet Vol.10,George Orwell,5,0
-ISBN0369,Pedro Páramo Vol.10,F. Scott Fitzgerald,5,0
 ISBN0127,El Túnel Vol.8,Gustave Flaubert,1,1
+ISBN0369,Pedro Páramo Vol.10,F. Scott Fitzgerald,5,0
 ISBN0128,Dune Vol.9,Homero,3,1
 ISBN0129,Guerra y Paz Vol.10,Jorge Luis Borges,1,0
-ISBN0123,La Casa de los Espíritus Vol.4,James Joyce,4,0
 ISBN0365,Hamlet Vol.6,Julio Cortázar,3,0
-ISBN0124,Ficciones Vol.5,Miguel de Cervantes,2,0
+ISBN0123,La Casa de los Espíritus Vol.4,James Joyce,4,0
 ISBN0366,Madame Bovary Vol.7,Julio Cortázar,1,0
-ISBN0125,Neuromante Vol.6,Fiódor Dostoyevski,1,0
+ISBN0124,Ficciones Vol.5,Miguel de Cervantes,2,0
 ISBN0367,Dune Vol.8,Frank Herbert,1,0
-ISBN0126,Fundación Vol.7,Homero,6,0
+ISBN0125,Neuromante Vol.6,Fiódor Dostoyevski,1,0
 ISBN0368,El Extranjero Vol.9,F. Scott Fitzgerald,2,0
+ISBN0126,Fundación Vol.7,Homero,6,0
 ISBN0361,Hamlet Vol.2,Fiódor Dostoyevski,1,0
-ISBN0120,Cien Años de Soledad Vol.1,Octavio Paz,1,1
 ISBN0362,Pedro Páramo Vol.3,Albert Camus,1,0
-ISBN0121,El Gran Gatsby Vol.2,Virginia Woolf,1,0
+ISBN0120,Cien Años de Soledad Vol.1,Octavio Paz,1,1
 ISBN0363,La Casa de los Espíritus Vol.4,J.K. Rowling,4,1
-ISBN0122,El Aleph Vol.3,Ernesto Sabato,5,0
+ISBN0121,El Gran Gatsby Vol.2,Virginia Woolf,1,0
 ISBN0364,Guerra y Paz Vol.5,Julio Cortázar,2,0
+ISBN0122,El Aleph Vol.3,Ernesto Sabato,5,0
 ISBN0360,Ficciones Vol.1,Virginia Woolf,2,0
-ISBN0336,El Hobbit Vol.7,Isaac Asimov,4,0
 ISBN0578,Madame Bovary Vol.9,J.R.R. Tolkien,6,0
-ISBN0579,Pedro Páramo Vol.10,Marcel Proust,1,0
+ISBN0336,El Hobbit Vol.7,Isaac Asimov,4,0
 ISBN0337,Fundación Vol.8,Ernesto Sabato,4,0
+ISBN0579,Pedro Páramo Vol.10,Marcel Proust,1,0
 ISBN0338,Lolita Vol.9,Juan Rulfo,9,0
 ISBN0339,El Aleph Vol.10,Franz Kafka,3,1
-ISBN0332,Hamlet Vol.3,Miguel de Cervantes,9,0
 ISBN0574,Crónica de una Muerte Anunciada Vol.5,Miguel de Cervantes,10,0
-ISBN0333,Cien Años de Soledad Vol.4,Ernesto Sabato,3,1
+ISBN0332,Hamlet Vol.3,Miguel de Cervantes,9,0
 ISBN0575,La Metamorfosis Vol.6,Gabriel García Márquez,1,0
-ISBN0334,Los Miserables Vol.5,Octavio Paz,5,0
+ISBN0333,Cien Años de Soledad Vol.4,Ernesto Sabato,3,1
 ISBN0576,Los Miserables Vol.7,James Joyce,2,0
-ISBN0335,Dune Vol.6,F. Scott Fitzgerald,5,0
+ISBN0334,Los Miserables Vol.5,Octavio Paz,5,0
 ISBN0577,Cien Años de Soledad Vol.8,Juan Rulfo,1,0
+ISBN0335,Dune Vol.6,F. Scott Fitzgerald,5,0
 ISBN0570,Fundación Vol.1,Ernesto Sabato,4,0
 ISBN0571,El Extranjero Vol.2,J.K. Rowling,1,1
-ISBN0330,Hamlet Vol.1,William Gibson,1,0
 ISBN0572,El Extranjero Vol.3,J.R.R. Tolkien,2,0
-ISBN0331,Orgullo y Prejuicio Vol.2,William Gibson,2,0
+ISBN0330,Hamlet Vol.1,William Gibson,1,0
 ISBN0573,El Extranjero Vol.4,Gabriel García Márquez,5,0
+ISBN0331,Orgullo y Prejuicio Vol.2,William Gibson,2,0
 ISBN0329,La Odisea Vol.10,Jane Austen,4,0
 ISBN0347,Los Miserables Vol.8,Isaac Asimov,5,0
 ISBN0105,Crimen y Castigo Vol.6,William Shakespeare,3,0
@@ -361,7 +361,7 @@ ISBN0306,El Aleph Vol.7,Vladimir Nabokov,4,0
 ISBN0541,Crimen y Castigo Vol.2,Jane Austen,2,0
 ISBN0783,Pedro Páramo Vol.4,J.K. Rowling,1,1
 ISBN0542,La Metamorfosis Vol.3,Ernesto Sabato,2,0
-ISBN0300,La Metamorfosis Vol.1,William Gibson,3,0
+ISBN0300,La Metamorfosis Vol.1,William Gibson,3,3
 ISBN0784,El Hobbit Vol.5,Gustave Flaubert,9,0
 ISBN0543,Crónica de una Muerte Anunciada Vol.4,Albert Camus,3,0
 ISBN0301,Lolita Vol.2,Octavio Paz,5,2
@@ -587,7 +587,7 @@ ISBN0882,Los Miserables Vol.3,Ernesto Sabato,3,0
 ISBN0641,Guerra y Paz Vol.2,William Shakespeare,1,0
 ISBN0883,El Túnel Vol.4,Franz Kafka,4,0
 ISBN0642,Lolita Vol.3,Miguel de Cervantes,3,0
-ISBN0400,El Gran Gatsby Vol.1,George Orwell,3,0
+ISBN0400,El Gran Gatsby Vol.1,George Orwell,3,3
 ISBN0884,Guerra y Paz Vol.5,Homero,2,0
 ISBN0643,Orgullo y Prejuicio Vol.4,Marcel Proust,3,0
 ISBN0401,Fundación Vol.2,James Joyce,2,0
@@ -735,7 +735,7 @@ ISBN0483,Ulises Vol.4,Miguel de Cervantes,5,0
 ISBN0242,Rayuela Vol.3,F. Scott Fitzgerald,1,0
 ISBN0484,Lolita Vol.5,Octavio Paz,5,0
 ISBN0243,Neuromante Vol.4,Fiódor Dostoyevski,4,0
-ISBN0001,Cien Años de Soledad Vol.2,León Tolstói,6,0
+ISBN0001,Cien Años de Soledad Vol.2,León Tolstói,6,2
 ISBN0485,El Señor de los Anillos Vol.6,Isaac Asimov,4,0
 ISBN0480,El Señor de los Anillos Vol.1,Isaac Asimov,1,0
 ISBN0481,Ficciones Vol.2,Juan Rulfo,1,0
